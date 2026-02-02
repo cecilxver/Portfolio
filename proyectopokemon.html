@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pókemon</title>
+    <!-- el script sirve para que siga las clases de este enlace -->
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="bg-rose-50 ">  
+    <!-- Sirve para que cambie el color del fondo -->
+    <div class="flex justify-center "> 
+        <!-- Con esto se activa flex y se mueve el contenido al centro -->
+        <h1 class="mt-5 text-5xl text-yellow-300 font-sans
+        [-webkit-text-stroke:2px_#2664AB] font-bold">Captura Pókemon</h1>
+<!-- El h1 tiene margenes, un texto grande, con un color específico y sus bordes -->
+    </div>
+<div class="flex justify-center">
+    <img  class="mt-5"src="pokemon.jpg" alt="Pokeball" height="550em"
+    width="1000em">
+</div>
+<div class="flex  gap-4 mt-5 items-start justify-center ">
+    <!-- gap sirve para que haya un espacio entre los elementos, también tiene margen y sus elementos están alineados -->
+        <div class="bg-rose-300 m-2 p-4 rounded w-1/2 border-2 border-solid w-xl">
+            <!-- la clase tiene un color específico, los bordes redondos, márgenes y padding -->
+            <h3 class="text-2xl bold">¿De qué trata Captura Pokémon?</h3>
+            <!-- el texto es grande y está en negrita -->
+            <p>Captura Pókemon se trata de un programa en el que dependiendo el pokémon que elijas y la pokeball que uses, te muestra cómo de posible es que condigas capturar a este Pókemon.</p>
+        </div>
+        <div class=" bg-blue-50 m-2 p-3 rounded w-1/2 border-2 border-solid w-xl">
+            <h3 class="text-2xl bold ">¿Cómo está programado?</h3>
+            <p>Captura Pokémon está programado con el programa IntelliJ y el lenguaje de programación, Java. De manera más interna, he usado métodos para crearlo, además de usar las fórmulas que usa los propios juegos de Pókemon para saber si puedes capturar al Pokémon en cuestión.</p>
+        </div>
+</div>
+</body>
+</html>

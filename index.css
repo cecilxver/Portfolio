@@ -1,0 +1,230 @@
+
+
+#hero{
+    /* Este hero está hecho para que quede el contenido en el centro, tenga un borde que lo distinga de las demás secciones, una altura determinada
+    y para que no esté pegado a los laterales le añadí un padding */
+   display: flex; 
+   height: 40em;
+   flex-direction: row;
+   border: 0.05px solid rgb(255, 255, 255);
+   align-items: center;
+   justify-content: center;
+   padding: 2em; 
+
+}
+
+#sobre_mi{
+    /* Esto está hecho para que los objetos dentro del contenedor estén alineados de forma horizontal y tenga una separación exacta */
+    display: flex;
+justify-content: center;
+    flex-direction: row;
+    gap: 3em;
+}
+
+
+#sobre_mi div{
+    /* Estas son las cajas dentro del sobre mí */
+    padding: 2em;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1em;
+     box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);   /*Esto se usa para que tenga sombra cada una de las cajas*/
+
+    border-radius: 10%; /*para que cada caja tenga bordes redondos*/
+    text-align: center;
+    width: 100%;
+    max-width: 20em; /*esto es para que las cajas se puedan adaptar a la pantalla pero no más grandes de 20em*/
+    height: auto;
+    background-color: #fde4fc;
+    overflow-wrap: break-word; /*este código lo busqué para que las palabras no se rompan o se salgan del div*/
+    word-wrap: break-word;
+    word-break: break-word;
+
+    
+}
+#sobre_mi div:hover{
+transform: scale(1.03); /*cuando el usuario pasa el ratón por encima debe aumentar un poco*/
+}
+
+
+.desc{ /*esta clase es la descripción del Hero, le añadí un margen*/
+margin-top: 0.01em;
+}
+.imagen img{ /*Esta es la imagen del hero*/
+    justify-content: flex-end; /*estos dos sirven para que esté a un lado de la página, en este caso casi al final*/
+    align-items: flex-end;
+    width: 18em;
+    height: 18em;
+    border-radius: 1em;
+    margin-left: 100px;
+    border: 0.05em solid black;
+    
+
+}
+.imagen img:hover{ /*cuando pasan el ratón por encima, debe aumentar*/
+     transform: scale(1.05);
+}
+
+
+.separador{ /*este código no es mío, es de la página de la que saqué la idea, únicamente modifiqué el color*/
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    margin: 0.5rem auto 1.5rem;
+    border-radius: 2px;
+    background: rgb(147, 63, 170);
+}
+.card{ /* Esto es en la sección de proyectos las cards*/
+    display: grid; /*usé display grid e hice que todo estuviese centrado*/
+    place-items: center;
+text-align: center;
+justify-content: center;
+background-color: #fde4fc;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  border-radius: 10%;
+  width: 100%;
+  max-width: 20em;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: break-word;
+
+}
+.card:hover{
+      transform: scale(1.03); /*cuando pase el ratón debe aumentar un poco*/
+
+}
+
+.card img{ /*cada imagen del proyecto debe tener un tamaño específico y un margen con el texto*/
+  margin-top: 1em;
+    width: 6em;
+    height: 6em;
+}
+.contenedor { /* en este contenedor se guardan las cards*/
+    display: grid; /* aquí use grid, para que hubiesen 5 columnas y todas del mismo tamaño*/
+    grid-template-columns:repeat(5, 1fr);
+    gap: 1em; /*esto es el espacio que debe haber entre las columnas*/
+}
+.habilidades{ /*esto es el contenedor de la sección habilidades*/
+   display: grid; /*aquí use de nuevo grid para que hiciera 5 columnas del mismo tamaño*/
+    grid-template-columns:repeat(5, 1fr);
+    gap: 4em; /*esto es la distancia entre los elementos*/
+    margin: 5em;
+    justify-items: center; /*cada elemento debe estar en el centro, además que deben estar en negrita*/
+    align-items: center;
+    font-weight: bold;
+}
+ .bubble{ /*estas son las "burbujas" en las que están los distintos lenguajes*/
+    text-transform: uppercase; /* todas las burbujas deben tener las letras en mayúsculas */
+    display: grid; /*usé grid de nuevo, alinee todo al centro*/
+    place-items: center;
+    align-items: center;
+    height: 3em; /*cada una tiene un tamaño determinado*/
+    background-color: #fff8f8;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    width: 9em;
+     overflow-wrap: break-word;
+    word-wrap: break-word;
+    word-break: break-word;
+    border-radius: 2em;
+}
+
+.bubble:hover{ /*cuando pase el ratón por encima debe cambiar el color del texto y la burbuja*/
+    color: #f8f3f3;
+    background-color: #e4a0fa;
+
+}
+.contacto{ /*este código no es mío, lo encontré en un repositorio, lo adapté para el portfolio*/
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+  padding: 2em; 
+}
+
+.contacto form{
+  display: flex;
+  flex-direction: column; /*debe mostrarse en columna y tener cierto espacio con las demás*/
+  gap: 1em;
+}
+
+.contacto input,
+.contacto textarea{ /*el input sirve para que el usuario escriba unos caracteres y textarea para que escriba más texto*/
+  width: 100%;
+  padding: 0.8em;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.contacto button{ /*el botón debe tener cierto margen para que no colapse con las demás
+    además le he cambiado la forma del curso cuando esté por encima*/
+    margin: 1em;
+  padding: 0.8em;
+  border: none;
+  border-radius: 2em;
+  background: #fde4fc;
+  cursor: pointer;
+  font-weight: bold;
+}
+#curriculum{ /*esto es el botón en el que puse el PDF del curriculum*/
+    margin:2em;
+  border-radius: 2em;
+  background: #fde4fc;
+
+}
+#curriculum a{ /* esto sirve para que el enlace del curriculum no tenga color el color por ser enlace*/
+      color: inherit; 
+}
+
+.contacto button:hover{ /*cuando pasa el ratón de cualquier botón, este aumenta*/
+  transform: scale(1.05);
+}
+
+footer{ /*Esto sirve para que el footer tenga el texto alineado*/
+    text-align: center;
+}
+h1{ /*todos los h1 tienen que tener un margen arriba y deben estar alineados al centro*/
+    margin-top: 2em;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+body{ /*debe tener una transición de un color a otro*/
+    background: linear-gradient(to bottom right, #efc7fc 10%, #FFFF 80%);
+}
+
+/*BARRA DE NAVEGACION*/
+nav{
+    position: sticky; /*esto sirve para que el enlace no se mueva*/
+    background-color: #efc7fc;
+    display: flex;
+    height: 5em;
+    flex-direction: row;
+    justify-content: space-evenly;  /*todos los espacios deben ser iguales*/
+    align-items: center;
+    top: 0; /*esto es para que se quede arriba*/
+    z-index: 1000; /*con ello se ve encima de otros elementos*/
+     box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+}
+nav a{ /*esto se refiere a los enlaces de la barra de navegación, le he quitado el color azul característico*/
+     color: inherit;      
+}
+
+button{
+    background-color: #f8cef8; /* amarillo cálido */
+  height: 5em;
+  width: 9em;
+  font-weight: bold;
+  margin: 1em;
+  padding: 0.6em 1.5em;
+  border: none;
+  border-radius: 12px; /* bordes redondeados */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+button:hover{
+      color: #f8f3f3;
+    background-color: #e4a0fa;
+}
